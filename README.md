@@ -36,7 +36,7 @@ The `ml_classification/` directory supports **Machine learning models to identif
 | `process_raw_data_into_wds.py` | Converts TIFF imagery and metadata pickles into split PNG/JSON samples and archives. |
 | `utils_for_process_raw.py` | TIFF-listing and image-conversion helpers for preprocessing. |
 | `process_raw_data_into_wds_only_positive.py` | Optional positive-only preprocessing variant. |
-| `run_script*`, `run_attn` | Slurm launcher templates; cluster settings and environment names require configuration. |
+| `run_script`, `run_attn`, `generate_slurm_jobs` | Slurm launcher templates; cluster settings and environment names require configuration. |
 
 ### Setup and data
 
