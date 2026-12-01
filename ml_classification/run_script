@@ -1,0 +1,15 @@
+#!/bin/bash -l
+#SBATCH --output=jobnm_%j.log
+#SBATCH --job-name=cl
+#SBATCH --qos=standard
+#SBATCH --nodes=1
+#SBATCH -p gpu
+#SBATCH -t 02:00:00
+
+conda activate sandia_2024
+
+python3 main_worker.py \
+    --current_state_name "$CURRENT_STATE_NAME" \
+    --model_name "$MODEL_NAME" \
+    --alpha "$ALPHA" \
+    --gamma "$GAMMA"

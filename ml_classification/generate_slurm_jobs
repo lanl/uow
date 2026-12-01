@@ -1,0 +1,20 @@
+#!/bin/bash
+
+# Define the states and models
+states=(PA NM OK TX CA)
+models=(regnet_y_400mf resnet50 vgg13_bn resnet101 effnetm)
+
+ALPHA=0.8
+GAMMA=2
+
+# Loop over all states and models
+for state in "${states[@]}"; do
+    for model in "${models[@]}"; do
+        #echo "Submitting job for State=$state, Model=$model"
+        
+        # Submit the job with exported environment variables
+        #sbatch --export=CURRENT_STATE_NAME="$state",MODEL_NAME="$model",ALPHA="$ALPHA",GAMMA="$GAMMA" run_script
+	echo "sbatch --export=CURRENT_STATE_NAME=\"$state\",MODEL_NAME=\"$model\",ALPHA=\"$ALPHA\",GAMMA=\"$GAMMA\" run_script"
+
+    done
+done
